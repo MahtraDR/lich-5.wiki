@@ -8,7 +8,7 @@ Double click lich.rbw to launch it, login to the game as you normally would. Ide
 
 Once in-game.
 
-`;repos download dependency`
+`;repos download dependency` - This might take awhile, since it should download all the scripts we use. 
 
 `;autostart add --global dependency`
 
