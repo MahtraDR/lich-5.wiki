@@ -1,0 +1,14 @@
+[Download the lich5 installer](https://bit.ly/WinLich5)
+
+[Download the zip of the testing branch here.](https://codeload.github.com/MahtraDR/lich-5/zip/refs/heads/staging_dr_initial_merge)
+
+unzip the testing zip, and copy those files over the lich installer's files. 
+
+Double click lich.rbw to launch it, login to the game as you normally would. Ideally you notice no functional difference at this stage.
+
+Once in-game.
+
+`;repos download dependency`
+`;autostart add --global dependency`
+
+From here, everything should be the same. Test stuff, break stuff if you can. Consider running `;setupaliases` etc...
