@@ -21,3 +21,12 @@ From here, everything should be the same. Test stuff, break stuff if you can. Co
 Copy over your yamls, run as you normally would. I'm running all mine in this environment, with t2, full setups.
 
 Note: When this is merged into lich5, the plan is that it will have dependency, and autostart it when it detects the game instance is DR.
+
+We seem to have three scripts that use gtk:
+```
+kill-counter.lic
+performance-monitor.lic
+status-monitor.lic
+```
+
+kill-counter seems to work as is, no changes needed, the other two are iffy.
