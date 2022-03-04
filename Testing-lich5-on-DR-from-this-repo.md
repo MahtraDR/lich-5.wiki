@@ -12,7 +12,7 @@ Once in-game.
 
 `;repos download dependency`
 
-`;dependency install` - the usual process, it'll be slow, wait till it finishes.
+`;dependency install` - the usual process, it'll be slow, wait till it finishes. Note: Throughout this whole test, we should be on lich version 5.3.2.
 
 `;autostart add --global dependency` - It's unclear to me if we need this, I think the previous step sets this. Can someone please confirm?
 
