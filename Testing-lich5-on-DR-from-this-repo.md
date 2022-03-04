@@ -4,6 +4,8 @@
 
 unzip the testing zip, and copy those files over the lich installer's files. 
 
+Just for this test, create an empty `custom` folder inside the scripts folder.
+
 Double click lich.rbw to launch it, login to the game as you normally would. Ideally you notice no functional difference at this stage.
 
 Once in-game.
