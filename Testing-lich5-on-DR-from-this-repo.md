@@ -15,3 +15,5 @@ Once in-game.
 From here, everything should be the same. Test stuff, break stuff if you can. Consider running `;setupaliases` etc...
 
 Copy over your yamls, run as you normally would. I'm running all mine in this environment, with t2, full setups.
+
+Note: When this is merged into lich5, the plan is that it will have dependency, and autostart it when it detects the game instance is DR.
