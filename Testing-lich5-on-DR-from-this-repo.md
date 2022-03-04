@@ -8,9 +8,9 @@ Double click lich.rbw to launch it, login to the game as you normally would. Ide
 
 Once in-game.
 
-`;repos download dependency` - This might take awhile, since it should download all the scripts we use. 
+`;repos download dependency`
 
-`;autostart add --global dependency`
+`;autostart add --global dependency` - This might take awhile, since it should download all the scripts we use. 
 
 From here, everything should be the same. Test stuff, break stuff if you can. Consider running `;setupaliases` etc...
 
