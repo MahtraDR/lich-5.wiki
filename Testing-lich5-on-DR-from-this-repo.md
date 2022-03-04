@@ -13,3 +13,5 @@ Once in-game.
 `;autostart add --global dependency`
 
 From here, everything should be the same. Test stuff, break stuff if you can. Consider running `;setupaliases` etc...
+
+Copy over your yamls, run as you normally would. I'm running all mine in this environment, with t2, full setups.
