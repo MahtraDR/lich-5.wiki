@@ -12,7 +12,9 @@ Once in-game.
 
 `;repos download dependency`
 
-`;autostart add --global dependency` - This might take awhile, since it should download all the scripts we use. 
+`;dependency install` - the usual process, it'll be slow, wait till it finishes.
+
+`;autostart add --global dependency` - It's unclear to me if we need this, I think the previous step sets this. Can someone please confirm?
 
 From here, everything should be the same. Test stuff, break stuff if you can. Consider running `;setupaliases` etc...
 
