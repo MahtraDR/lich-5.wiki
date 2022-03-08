@@ -12,8 +12,6 @@ Once in-game.
 
 `;dependency install` - the usual process, it'll be slow, wait till it finishes. Note: Throughout this whole test, we should be on lich version 5.3.2.
 
-`;autostart add --global dependency` - It's unclear to me if we need this, I think the previous step sets this. Can someone please confirm?
-
 From here, everything should be the same. Test stuff, break stuff if you can. Consider running `;setupaliases` etc...
 
 Copy over your yamls, run as you normally would. I'm running all mine in this environment, with t2, full setups.
