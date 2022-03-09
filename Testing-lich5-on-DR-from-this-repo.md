@@ -10,7 +10,7 @@ Once in-game.
 
 `;repos download dependency`
 
-`;dependency install` - the usual process, it'll be slow, wait till it finishes. Note: Throughout this whole test, we should be on lich version 5.3.2.
+`;dependency install` - the usual process, it'll be slow, wait till it finishes. Note: Throughout this whole test, we should be on lich version 5.4.1
 
 From here, everything should be the same. Test stuff, break stuff if you can. Consider running `;setupaliases` etc...
 
